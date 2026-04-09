@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Calculadora de Notas EPN</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Calculadora de Notas EPN</h1>
+      <p>Ingresa las notas del primer y segundo bimestre. La suma debe ser ≥ 14 para aprobar. Si está entre 9 y 13.9, te mostramos cuánto necesitas en el supletorio.</p>
+
+      <form id="grade-form" class="form-card">
+        <label for="bim1">Primer bimestre (0-10)</label>
+        <input id="bim1" name="bim1" type="number" min="0" max="10" step="0.1" placeholder="Ej. 7.5" />
+
+        <label for="bim2">Segundo bimestre (0-10)</label>
+        <input id="bim2" name="bim2" type="number" min="0" max="10" step="0.1" placeholder="Ej. 6.5" />
+
+        <button type="submit">Calcular</button>
+        <button type="reset" class="secondary">Limpiar</button>
+      </form>
+
+      <div id="result" class="result" aria-live="polite"></div>
+    </section>
+  </main>
+  <script src="app.js" defer></script>
+</body>
+</html>
